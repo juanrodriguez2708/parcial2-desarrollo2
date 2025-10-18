@@ -1,0 +1,17 @@
+{
+  "name": "parcial2-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "API REST Parcial 2 - Desarrollo de Software II",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

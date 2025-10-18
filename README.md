@@ -1,22 +1,11 @@
-# Parcial 2 - Desarrollo de Software II
+Juan David Rodriguez
 
-## Instrucciones para correr el proyecto
+ID: 407020
 
-```bash
-npm install
-npm run dev
-```
+El proyecto se desarrolló utilizando Node.js y Express.js, implementando una arquitectura por capas que separa claramente las responsabilidades en rutas, servicios y repositorios. Esta estructura se eligió para mantener un código modular, limpio y fácil de mantener, permitiendo aislar cada parte del sistema según su función.
 
-Servidor: [http://localhost:3000](http://localhost:3000)
+La elección de Express.js se debe a su simplicidad y eficacia para construir APIs REST, permitiendo manejar endpoints de forma clara y eficiente. Además, este enfoque modular sigue las buenas prácticas vistas en clase, promoviendo la separación de responsabilidades y un flujo de datos más limpio entre capas.
 
-## Endpoints principales
-- POST `/tasks`
-- GET `/tasks`
-- GET `/tasks?status=pending`
-- PATCH `/tasks/:id/status`
-- DELETE `/tasks/:id`
-- GET `/tasks/overdue`
+enlace al video
 
-## Autor
-**Juan David Rodríguez**  
-Código: *(407020)*
+https://drive.google.com/file/d/1cT6buC4jFGSEppgZ88x2wiowRHJuMu6q/view?usp=sharing
